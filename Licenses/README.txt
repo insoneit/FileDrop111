@@ -1,4 +1,4 @@
-FileDrop 1.3.1 · bundled libraries
+FileDrop 1.4.0 · bundled libraries
 
 QRCoder 1.10.0, MIT. See QRCoder.txt
 MetadataExtractor 2.10.0, Copyright Drew Noakes 2002-2026. Apache-2.0.txt
@@ -7,4 +7,3 @@ XmpCore 6.1.10.1, Copyright 2015-2021, port of Adobe XMP SDK by Yakov Danila, Na
 Microsoft .NET, ASP.NET Core, Windows Desktop 9.0.23, System.Drawing.Common and Microsoft.Win32.SystemEvents. See dotnet.txt, windowsdesktop.txt and the accompanying NOTICES files.
 
 No third-party service is required to run FileDrop.
-
